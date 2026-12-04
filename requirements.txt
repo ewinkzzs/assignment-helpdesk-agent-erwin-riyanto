@@ -1,0 +1,9 @@
+# Versi dikunci sama dengan yang dipakai saat pengujian, agar image Docker reproducible.
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pandas==3.1.2
+numpy==2.5.5
+faiss-cpu==1.16.0
+google-genai==3.7.0
+python-dotenv==1.2.4
